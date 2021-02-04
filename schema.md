@@ -24,3 +24,10 @@ saves
 
 belongs to user
 belongs to recipe
+
+comments
+- id
+- author_id
+- recipe_id
+- rating
+- body
