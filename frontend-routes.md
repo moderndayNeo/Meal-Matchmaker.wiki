@@ -1,9 +1,9 @@
-/ - WelcomePage
-/recipe-generator - RecipeGenerator
-/recipe - Recipe
-/contact - ContactPage
-/:notfound - WelcomePage
+* / - WelcomePage
+* /recipe-generator - RecipeGenerator
+* /recipe - Recipe
+* /contact - ContactPage
+* /:notfound - WelcomePage
 
-/login
-/register
-/profile - Profile
+* /login
+* /register
+* /profile - Profile
