@@ -1,3 +1,4 @@
+```js
 const context = {
     session: {
         isAuthenticated: true,
@@ -8,3 +9,4 @@ const context = {
         },
     },
 }
+```
